@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0D4A2E" />
+    <title>انقطاع الاتصال بالإنترنت | U.G.E.M | FLSH</title>
+    <style>
+      :root { color-scheme: light dark; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+        font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+        background: #faf8f2;
+        color: #142019;
+      }
+      .card {
+        max-width: 440px;
+        width: 100%;
+        background: #ffffff;
+        border: 2px solid rgba(234, 179, 8, 0.55);
+        border-radius: 20px;
+        padding: 28px 24px;
+        text-align: center;
+        box-shadow: 0 18px 40px -16px rgba(13, 74, 46, 0.18);
+      }
+      .logo {
+        width: 84px;
+        height: 84px;
+        border-radius: 50%;
+        border: 2px solid #eab308;
+        object-fit: contain;
+        background: #fff;
+        padding: 4px;
+      }
+      h1 {
+        margin: 16px 0 8px;
+        font-size: 20px;
+        color: #0d4a2e;
+      }
+      p {
+        margin: 0 0 18px;
+        font-size: 14px;
+        line-height: 1.7;
+        color: #526158;
+      }
+      .notice {
+        background: #fefce8;
+        border: 1px solid rgba(234, 179, 8, 0.5);
+        border-radius: 12px;
+        padding: 12px;
+        font-size: 12px;
+        color: #714e05;
+        margin-bottom: 18px;
+      }
+      button {
+        background: #0d4a2e;
+        color: #ffffff;
+        border: none;
+        border-radius: 12px;
+        padding: 12px 24px;
+        font-size: 14px;
+        font-weight: 700;
+        cursor: pointer;
+      }
+      button:hover { background: #145c3a; }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <img class="logo" src="/pwa-192x192.png" alt="شعار U.G.E.M" />
+      <h1>انقطع الاتصال بالإنترنت</h1>
+      <p>
+        تعذر الاتصال بخادم <strong>U.G.E.M | FLSH</strong> حالياً. سيعاد الاتصال تلقائياً فور عودة الشبكة.
+      </p>
+      <div class="notice">
+        لضمان دقة المداومات والبيانات، لا يمكن تسجيل مداومات جديدة أو عرض بيانات مباشرة دون اتصال بالخادم.
+      </div>
+      <button type="button" onclick="window.location.reload()">إعادة المحاولة الآن</button>
+    </main>
+    <script>
+      window.addEventListener('online', function () {
+        window.location.reload();
+      });
+    </script>
+  </body>
+</html>

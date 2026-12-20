@@ -1,0 +1,6 @@
+{
+  "name": "U.G.E.M – نظام إدارة المداومة",
+  "description": "النظام الإلكتروني المتكامل لإدارة المداومة والحضور والغياب والطلبة داخل الاتحاد العام للطلبة الموريتانيين",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
